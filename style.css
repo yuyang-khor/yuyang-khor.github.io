@@ -1,7 +1,7 @@
 *{
     margin:0;
     padding:0;
-    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    /* font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; */
     box-sizing: border-box;
 }
 html{
@@ -772,4 +772,102 @@ form .btn2{
     color: #61b752;
     margin-top: -40px;
     display: block;
+}
+
+
+/* Font and Color Styles */
+:root {
+  --page: #101418;
+  --surface: #1a2229;
+  --heading: #f1f5f7;
+  --text: #b8c4cc;
+  --accent: #72dfca;
+  --border: #344149;
+}
+
+body {
+  background: var(--page);
+  color: var(--text);
+  font-family: "Geist", system-ui, sans-serif;
+}
+
+button, input, textarea {
+  font: inherit;
+}
+
+nav ul li a {
+  color: var(--heading);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.header-text h1 {
+  color: var(--heading);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+}
+
+.subtitle {
+  color: var(--heading);
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+.projects-list div h2, .port-desc, #experience h3 {
+  color: var(--heading);
+  font-size: clamp(1.25rem, 2vw, 1.375rem);
+  font-weight: 600;
+}
+
+.about-col-2 > p, .card p, .port-sub, #experience article p {
+  max-width: 65ch;
+  color: var(--text);
+  font-size: clamp(1rem, 1.2vw, 1.0625rem);
+  line-height: 1.65;
+}
+
+.header-text h1 span, .header-text p span, .port-sub span,
+.tab-contents ul li span, .contact-left p i,
+.social-icons a:hover, nav ul li a:hover {
+  color: var(--accent);
+}
+
+.tab-links::after {
+  background: var(--accent);
+}
+
+.projects-list div, .card, form input, form textarea, .copyright {
+  background: var(--surface);
+  color: var(--text);
+}
+
+.projects-list div:hover {
+  background: #212d34;
+}
+
+.btn {
+  border-color: var(--accent);
+}
+
+.btn.btn2, .btn:hover, .card label {
+  background: var(--accent);
+  color: var(--page);
+}
+
+.layer, .layer-grp, .layer-vid, .layer-army {
+  background: linear-gradient(transparent, rgba(16, 20, 24, 0.95));
+  color: var(--heading);
+}
+
+.meta {
+  font-family: "Geist Mono", monospace;
+  font-size: 0.875rem;
+  color: var(--text);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
 }
